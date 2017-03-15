@@ -19,7 +19,7 @@ _____________________________________________________________________
 
 ## Feature Overview
 
-|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Auswählen.jpeg" width="320">|[Pizza Auswählen](https://github.com/leoni7/wikiKonstruction/wiki/Pizzen)|
+|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Auswählen.jpeg" width="320">|[select pizza](https://github.com/leoni7/wikiKonstruction/wiki/Pizzen)|
 |----------------------------------------------------------------------------------------------------|---------|
-|[Zusatzzutaten auswählen](https://github.com/leoni7/wikiKonstruction/wiki/Zusatzzutaten)|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Zutaten.jpeg" width="320">|
-|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Bestellen.jpeg" width="320">|[Bestellen](https://github.com/leoni7/wikiKonstruction/wiki/Bestellung)|
+|[select additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Zusatzzutaten)|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Zutaten.jpeg" width="320">|
+|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Bestellen.jpeg" width="320">|[order](https://github.com/leoni7/wikiKonstruction/wiki/Bestellung)|
