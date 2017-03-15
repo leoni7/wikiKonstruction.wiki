@@ -1,4 +1,4 @@
-# HOME
+## HOME
 
 Welcome to the *Pzz.io* wiki!
 
