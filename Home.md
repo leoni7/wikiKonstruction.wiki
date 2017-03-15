@@ -1,4 +1,4 @@
-#HOME
+# HOME
 
 Welcome to the *Pzz.io* wiki!
 
@@ -17,5 +17,6 @@ is an adventure to order traditional pizza.
 This Software implements the online ordering prozess interface.
 _____________________________________________________________________
 
-##Feature Overview
+## Feature Overview
+
 
