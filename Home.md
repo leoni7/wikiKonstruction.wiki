@@ -18,7 +18,7 @@ This Software implements the online ordering prozess interface.
 _____________________________________________________________________
 
 ## Feature Overview
-|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Auswählen.jpeg" width="320">|[select pizza](https://github.com/leoni7/wikiKonstruction/wiki/Pizzen)|
+
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Auswählen.jpeg" width="320">|[select pizza](https://github.com/leoni7/wikiKonstruction/wiki/Pizzen)|
 |----------------------------------------------------------------------------------------------------|---------|
 |[select additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Zusatzzutaten)|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Zutaten.jpeg" width="320">|
