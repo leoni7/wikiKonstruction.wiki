@@ -5,8 +5,8 @@
 ### Essentials
 * [How it works](https://github.com/leoni7/wikiKonstruction/wiki/How-it-works)
 * [How to use](https://github.com/leoni7/wikiKonstruction/wiki/How-to-use)
-* [Pizzen](https://github.com/leoni7/wikiKonstruction/wiki/Pizzas)
-* [Zusatzzutaten](https://github.com/leoni7/wikiKonstruction/wiki/Additional-ingredients)
+* [Pizzas](https://github.com/leoni7/wikiKonstruction/wiki/Pizzas)
+* [Additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Additional-ingredients)
 
 ###Getting started 
 * [Order progress](https://github.com/leoni7/wikiKonstruction/wiki/Order-progress)
