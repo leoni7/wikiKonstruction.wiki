@@ -7,7 +7,7 @@ Here's a variety of provided pizzas:
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/frutti-di-mare.png" width="320">| Pizza Frutti Di Mare|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/funghi.png" width="320">| Pizza Funghi|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/hawaii.png" width="320">| Pizza Hawaii|
-|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/magherita.png" width="320">| Pizza Magherita|
+|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/margherita.png" width="320">| Pizza Margherita|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/prosciutto.png" width="320">| Pizza Prosciutto|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/provinciale.png" width="320">| Pizza Provinciale|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/quattro-stagione.png" width="320">| Pizza Quattro Stagione
