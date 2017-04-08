@@ -3,6 +3,7 @@ Rosetti's Lieferservice offers a huge diversity of the world of Pizza.
 Here's a variety of provided pizzas:
 
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/capricciosa.png" width="320">| Pizza Capricciosa|
+|--------------------------------------------------------------------------------------------------------------|-------------------|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/frutti-di-mare.png" width="320">| Pizza Frutti Di Mare|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/funghi.png" width="320">| Pizza Funghi|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/pizzaimg/hawaii.png" width="320">| Pizza Hawaii|
