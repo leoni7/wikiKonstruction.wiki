@@ -12,6 +12,6 @@
 * [Order progress](https://github.com/leoni7/wikiKonstruction/wiki/Order-progress)
 * [Start page](https://github.com/leoni7/wikiKonstruction/wiki/Start-page)
 * [Article Overview](https://github.com/leoni7/wikiKonstruction/wiki/Article-Overview)
-* [Article Screen](https://github.com/leoni7/wikiKonstruction/wiki/Article-Screen)
-* [Cart](https://github.com/leoni7/wikiKonstruction/wiki/Cart)
+* [Article View Screen](https://github.com/leoni7/wikiKonstruction/wiki/Article-View-Screen)
+* [Shopping Cart](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart)
 * [Checkout Screen](https://github.com/leoni7/wikiKonstruction/wiki/Checkout-Screen)
