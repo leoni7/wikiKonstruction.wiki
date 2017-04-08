@@ -8,7 +8,7 @@
 * [Pizzas](https://github.com/leoni7/wikiKonstruction/wiki/Pizzas)
 * [Additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Additional-ingredients)
 
-###Getting started 
+### Getting started 
 * [Order progress](https://github.com/leoni7/wikiKonstruction/wiki/Order-progress)
 * [Start page](https://github.com/leoni7/wikiKonstruction/wiki/Start-page)
 * [Article Overview](https://github.com/leoni7/wikiKonstruction/wiki/Article-Overview)
