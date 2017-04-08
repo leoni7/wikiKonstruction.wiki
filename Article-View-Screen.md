@@ -3,4 +3,4 @@ On this page, he can select additional ingredients, aligned to the specific pizz
 
 <img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Article_View_Screen.png">
 
-After the user added the pizza to the shopping cart by clicking the `Zum Warenkorb` button, he finds his product listed in the [shopping cart](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart) .
+After the user added the pizza to the shopping cart by clicking the `In den Warenkorb` button, he finds his product listed in the [shopping cart](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart) .
