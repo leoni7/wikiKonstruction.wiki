@@ -1,5 +1,5 @@
 ### About
-* [Overview](https://github.com/leoni7/wikiKonstruction/wiki/Overview)
+* [Home](https://github.com/leoni7/wikiKonstruction/wiki/Home)
 * [Requirements](https://github.com/leoni7/wikiKonstruction/wiki/Requirements)
 * [Support](https://github.com/leoni7/wikiKonstruction/wiki/Support)
 ### Essentials
