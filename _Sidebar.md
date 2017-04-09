@@ -8,9 +8,7 @@
    * [Server structure](https://github.com/leoni7/wikiKonstruction/wiki/Server-structure)
    * [Cookies and Session Management](https://github.com/leoni7/wikiKonstruction/wiki/Cookies-and-Session-Management)
    * [Front End Webstore](https://github.com/leoni7/wikiKonstruction/wiki/Front-End-Webstore)
-* [How to use](https://github.com/leoni7/wikiKonstruction/wiki/How-to-use)
-* [Pizzas](https://github.com/leoni7/wikiKonstruction/wiki/Pizzas)
-* [Additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Additional-ingredients)
+* [How to start](https://github.com/leoni7/wikiKonstruction/wiki/How-to-start)
 
 ### Getting started 
 * [Order progress](https://github.com/leoni7/wikiKonstruction/wiki/Order-progress)
@@ -19,6 +17,7 @@
 * [Article View Screen](https://github.com/leoni7/wikiKonstruction/wiki/Article-View-Screen)
 * [Shopping Cart](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart)
 * [Checkout Screen](https://github.com/leoni7/wikiKonstruction/wiki/Checkout-Screen)
+* [Pizzas](https://github.com/leoni7/wikiKonstruction/wiki/Pizzas)
 
 ### Technical Details
 * [Request Mapping](https://github.com/leoni7/wikiKonstruction/wiki/Request-Mapping)
