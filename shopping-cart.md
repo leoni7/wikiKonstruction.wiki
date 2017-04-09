@@ -1,8 +1,7 @@
-The shopping cart is opened by clicking the symbol at the right top corner. 
-Here the user sees all its added pizzas so far, with additional ingredients and amount of pizza as well as single and entired pricing.
+Der Warenkorb bietet eine Ausnahme zu den restlichen Ansichten, da er nicht über eine eigene Seite verfügt, sondern lediglich ein überlappendes Fenster ist. Der Warenkorb öffnet sich sobald man den Knopf rechts oben klickt.
+Das erscheinende Fenster bietet eine Übersicht über alle bisher zum Warenkorb hinzugefügten Pizzen, ihren jeweiligen Extrazutaten, der Anzahl und der resultierenden Preise.
 
 <img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Shopping_cart.png">
 
-At the end of every line of the listed pizza, this product can be removed from the shoppping cart by clicking the `entfernen`button. This option also can be used on all listed pizzas by pressing the `Warenkorb leeren` button. This is used to clear the hole shopping cart.
-
-If the user finished his selection by clicking `Zur Kasse`, he gets to the [payment process](https://github.com/leoni7/wikiKonstruction/wiki/Checkout-Screen) .
+In jeder Zeile gibt es einen Knopf, der einen Artikel aus der entsprechenden Zeile entfernt. Am Ende des Warenkorbes findet sich ein Knopf `Warenkorb leeren`, der alle Artikel aus dem Warenkorb entfernt.
+Des Weiteren gibt es daneben eine Knopf, der dann den [Checkout Screen](https://github.com/leoni7/wikiKonstruction/wiki/Checkout-Screen) zum Ausfüllen des Lieferformulars öffnet.
