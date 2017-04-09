@@ -1,6 +1,7 @@
-After the selection of a certain pizza, the user gets to the detailed view. 
-On this page, he can select additional ingredients, aligned to the specific pizza, and the amount of this pizza he wants to order.
+Nachdem ein bestimmter Artikel aus der Gesamtübersicht ausgewählt wurde, öffnet sich die Detailansicht. Diese beinhaltet nochmals das Bild der Pizza, ihren Namen, ihren Preis, eine Beschreibung und eine Auswahl an verfügbaren Extrazutaten.
 
 <img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Article_View_Screen.png">
 
-After the user added the pizza to the shopping cart by clicking the `In den Warenkorb` button, he finds his product listed in the [shopping cart](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart) .
+Nach einem Klick auf `In den Warenkorb` befindet sich die Pizza im [Warenkorb](https://github.com/leoni7/wikiKonstruction/wiki/shopping-cart) .
+
+Mithilfe des Zurückpfeils in der linken oberen Ecke kann auf die [Pizzen Übersicht](https://github.com/leoni7/wikiKonstruction/wiki/Article-Overview) zurückgekehrt werden.
