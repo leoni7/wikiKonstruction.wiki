@@ -1,7 +1,7 @@
 ### About
 * [Home](https://github.com/leoni7/wikiKonstruction/wiki/Home)
 * [Requirements](https://github.com/leoni7/wikiKonstruction/wiki/Requirements)
-* [Support](https://github.com/leoni7/wikiKonstruction/wiki/Support)
+* [FAQ](https://github.com/leoni7/wikiKonstruction/wiki/FAQ)
 ### Essentials
 * [How it works](https://github.com/leoni7/wikiKonstruction/wiki/How-it-works)
    * [Infrastructure](https://github.com/leoni7/wikiKonstruction/wiki/Infrastructure)
