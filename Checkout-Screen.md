@@ -1,5 +1,5 @@
 ### Eingabeformular
-Auf dieser Seite befindet sich ein Eingabeformular, in welches (Vor-)Name, Adresse, E-Mail-Adresse und Telefonnummer eingegeben wird. Dies wird benötigt, um die Lieferadresse bestimmen und damit die Bestellung abzuschließen. Die meisten Felder sind notwendig, d.h. sie lassen kein leeres Feld zu.
+Auf dieser Seite befindet sich ein Eingabeformular, in welches (Vor-)Name, Adresse, E-Mail-Adresse und Telefonnummer eingegeben wird. Dies wird benötigt, um die Lieferadresse und andere Daten des Kunden zu bestimmen und damit die Bestellung abzuschließen. Die meisten Felder sind notwendig, d.h. sie lassen kein leeres Feld zu.
 
 
 <img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Checkout_Screen.png">
