@@ -19,7 +19,7 @@ _____________________________________________________________________
 
 ## Feature Overview
 
-|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Start_page.jpeg" width="320">|[Startseite - Startpunkt der Applikation](https://github.com/leoni7/wikiKonstruction/wiki/Start-page)|
+|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/start_page.png" width="320">|[Startseite - Startpunkt der Applikation](https://github.com/leoni7/wikiKonstruction/wiki/Start-page)|
 |----------------------------------------------------------------------------------------------------|---------|
 |[select additional ingredients](https://github.com/leoni7/wikiKonstruction/wiki/Zusatzzutaten)|<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Zutaten.jpeg" width="320">|
 |<img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/Bestellen.jpeg" width="320">|[order](https://github.com/leoni7/wikiKonstruction/wiki/Bestellung)|
