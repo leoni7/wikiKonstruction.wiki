@@ -9,9 +9,9 @@ Bitte benutzen Sie die Seitenleiste zur Navigation!
 [[https://github.com/leoni7/wikiKonstruction/blob/master/images/smallerName.png]]
 
 
-**_Mama Rosetti’s Pizzalieferservice_** makes Pizza great again!
+**_Mama Rosetti’s Pizzaservice_** makes Pizza great again!
 
-Mit seinem einfachen und illustrierten Design sowie seines zuverlässigen Lieferservices macht **_Mama Rosetti’s Pizzalieferservice_** das Bestellen traditioneller Pizza zu einem eigenen Abendteuer.
+Mit seinem einfachen und illustrierten Design sowie seines zuverlässigen Lieferservices macht **_Mama Rosetti’s Pizzaservice_** das Bestellen traditioneller Pizza zu einem eigenen Abendteuer.
 
 Diese Software implementiert den Online-Bestellprozess.
 
