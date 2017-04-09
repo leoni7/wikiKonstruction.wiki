@@ -1,5 +1,7 @@
-On this page, the user starts its ordering process. The start page (index screen) is called with the start of the application. 
+Auf dieser Seite beginnt der Bestellprozess. Dies ist der normale Startpunkt, nach dem die Applikation gestartet wurde.
 
 <img src="https://github.com/leoni7/wikiKonstruction/blob/master/images/start_page.png">
 
-By clicking the `Jetzt bestellen` button, the user gets to the [article overview](https://github.com/leoni7/wikiKonstruction/wiki/Article-Overview). 
+Der erste Aufruf dieser Seite liefert den einzigen statischen Inhalt, nämlich die index.html, welche die Links auf alle weiteren, verwendeten Ressourcen beinhaltet.
+
+Mit dem Klick auf `Jetzt bestellen` wechselt die Ansicht auf die [Pizzen Übersicht](https://github.com/leoni7/wikiKonstruction/wiki/Article-Overview). 
