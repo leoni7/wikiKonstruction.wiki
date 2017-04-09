@@ -20,4 +20,5 @@
 * [Checkout Screen](https://github.com/leoni7/wikiKonstruction/wiki/Checkout-Screen)
 
 ### Technical Details
-* 
+* [Request Mapping](https://github.com/leoni7/wikiKonstruction/wiki/Request-Mapping)
+* [Validation of input form](https://github.com/leoni7/wikiKonstruction/wiki/Validation-of-input-form)
