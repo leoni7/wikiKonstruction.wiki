@@ -11,7 +11,7 @@ Bitte benutzen Sie die Seitenleiste zur Navigation!
 
 **_Mama Rosetti’s Pizzalieferservice_** makes Pizza great again!
 
-Mit seinem einfachen und bildlichen Design sowie seines zuverlässigen Lieferservices macht **_Mama Rosetti’s Pizzalieferservice_** das Bestellen traditioneller Pizza zu einem eigenen Abendteuer.
+Mit seinem einfachen und illustrierten Design sowie seines zuverlässigen Lieferservices macht **_Mama Rosetti’s Pizzalieferservice_** das Bestellen traditioneller Pizza zu einem eigenen Abendteuer.
 
 Diese Software implementiert den Online-Bestellprozess.
 
